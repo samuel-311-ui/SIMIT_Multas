@@ -8,9 +8,9 @@ Extraer, limpiar y analizar el historial de multas para identificar patrones y p
 
 ## Flujo del proyecto
 
-```
+
 API de datos.gov.co  ->  Databricks (tablas Delta)  ->  Limpieza  ->  Análisis estadístico  ->  Power BI
-```
+
 
 1. **Extracción:** consulta del conjunto de datos a través de la API de datos.gov.co.
 2. **Almacenamiento:** carga de la información en tablas Delta.
