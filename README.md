@@ -23,8 +23,6 @@ Estructura del repositorio
 .
 ├── notebooks/
 │   └── Historial_de_Multas_SIMIT.ipynb
-├── dashboard/
-│   └── Dashboard_Multas_SIMIT.pbix
 ├── img/
 │   └── dashboard.png
 └── README.md
@@ -32,13 +30,13 @@ Dashboard
 
 Dashboard de multas SIMIT
 
-Para explorarlo, descarga dashboard/Dashboard_Multas_SIMIT.pbix y ábrelo con Power BI Desktop.
+Para explorarlo, descarga el archivo .pbix desde Releases y ábrelo con Power BI Desktop.
 
 Cómo ejecutar
 Clona el repositorio.
 Importa notebooks/Historial_de_Multas_SIMIT.ipynb en tu espacio de trabajo de Databricks.
 Ejecuta las celdas en orden.
-Abre el archivo .pbix en Power BI Desktop.
+Abre en Power BI Desktop el archivo .pbix descargado de Releases.
 Fuente de datos
 
 Datos abiertos publicados en datos.gov.co.
