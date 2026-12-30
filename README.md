@@ -40,6 +40,12 @@ API de datos.gov.co  ->  Databricks (tablas Delta)  ->  Limpieza  ->  Análisis 
 
 ![Dashboard de multas SIMIT](img/dashboard.png)
 
+## Hallazgos
+
+- Antioquia es el departamento con más registros, seguido de Bogotá D.C. y Valle del Cauca.
+- Por ciudad, Bogotá ocupa el primer lugar, seguida de Medellín y Cali.
+- Hay más multas sin pagar que pagadas.
+
 Para explorarlo, descarga el archivo `.pbix` desde [Releases](../../releases/latest) y ábrelo con Power BI Desktop.
 
 ## Cómo ejecutar
